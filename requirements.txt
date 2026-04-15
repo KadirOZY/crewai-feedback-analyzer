@@ -1,0 +1,7 @@
+crewai==0.121.1
+crewai-tools==0.45.0
+langchain-openai==0.3.18
+datasets==3.6.0
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-dotenv==1.1.0
